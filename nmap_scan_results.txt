@@ -8,33 +8,33 @@ Tool Used: Nmap
 
 Operating System: Kali Linux / Ubuntu
 
-Target IP: [Enter your actual IP]
+Target IP: 192.38.31.49
 
-Scan Date: [Enter date]
+Scan Date: 04-12-2026
 
 ## 2. Basic Scan Results
 
 Command:
-nmap [TARGET_IP]
+nmap 127.0.0.1
 
 Results:
-[Paste your actual basic scan output here]
+service_detection.png
 
 ## 3. Service Version Detection
 
 Command:
-sudo nmap -sV [TARGET_IP]
+sudo nmap -sV 127.0.0.1
 
 Results:
-[Paste your actual service scan output here]
+port_detection.png
 
 ## 4. Operating System Detection
 
 Command:
-sudo nmap -O [TARGET_IP]
+sudo nmap -O 127.0.0.1
 
 Results:
-[Paste your actual OS detection output here]
+os_detection.png
 
 ## 5. Open Port Analysis
 
