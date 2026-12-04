@@ -1,0 +1,15 @@
+# Nmap 7.94SVN scan initiated Fri Dec  4 14:26:05 2026 as: nmap -O -oN os_scan.txt 127.0.0.1
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.000033s latency).
+Not shown: 998 closed tcp ports (reset)
+PORT     STATE SERVICE
+631/tcp  open  ipp
+3306/tcp open  mysql
+Device type: general purpose
+Running: Linux 2.6.X
+OS CPE: cpe:/o:linux:linux_kernel:2.6.32
+OS details: Linux 2.6.32
+Network Distance: 0 hops
+
+OS detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Fri Dec  4 14:26:06 2026 -- 1 IP address (1 host up) scanned in 1.35 seconds

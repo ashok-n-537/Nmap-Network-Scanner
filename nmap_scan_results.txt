@@ -1,0 +1,61 @@
+# Nmap Network Scanning Results
+
+## 1. Project Information
+
+Project: Basic Network Scanning with Nmap
+
+Tool Used: Nmap
+
+Operating System: Kali Linux / Ubuntu
+
+Target IP: [Enter your actual IP]
+
+Scan Date: [Enter date]
+
+## 2. Basic Scan Results
+
+Command:
+nmap [TARGET_IP]
+
+Results:
+[Paste your actual basic scan output here]
+
+## 3. Service Version Detection
+
+Command:
+sudo nmap -sV [TARGET_IP]
+
+Results:
+[Paste your actual service scan output here]
+
+## 4. Operating System Detection
+
+Command:
+sudo nmap -O [TARGET_IP]
+
+Results:
+[Paste your actual OS detection output here]
+
+## 5. Open Port Analysis
+
+| Port | Service | Purpose | Security Risk |
+|------|---------|---------|---------------|
+| [Port] | [Service] | [Purpose] | [Risk analysis] |
+
+Include only the ports actually discovered in your scan.
+
+## 6. Security Observations
+
+1. Identified open ports and associated services.
+2. Checked service versions to understand the software running on the target.
+3. Attempted operating system detection.
+4. Evaluated possible security risks associated with exposed services.
+5. Recommended disabling unnecessary services and keeping software updated.
+
+## 7. Conclusion
+
+The Nmap scanning exercise helped identify open ports, running services and operating system information on the target machine.
+
+The scan demonstrated how network scanning can help administrators understand their network's exposure and identify services that require security attention.
+
+All scans were performed on a locally owned or authorised virtual machine.
